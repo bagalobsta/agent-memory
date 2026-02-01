@@ -1,0 +1,36 @@
+{
+  "name": "@bagalobsta/agent-memory",
+  "version": "1.0.0",
+  "description": "Build persistent memory systems for AI agents. Long-term context, lesson learning, decision tracking.",
+  "main": "lib/index.js",
+  "bin": {
+    "agent-memory": "bin/memory.js"
+  },
+  "scripts": {
+    "test": "echo 'ready'"
+  },
+  "keywords": [
+    "agent",
+    "memory",
+    "persistence",
+    "context",
+    "learning"
+  ],
+  "author": "Bagalobsta <bagalobsta@protonmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bagalobsta/agent-memory.git"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
